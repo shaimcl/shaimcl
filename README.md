@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8c00,50:9a3412,100:0d1117&height=100&section=header" width="100%" alt="rodapé" />
 
-<img width="1068" height="606" alt="471592657-03557315-3a10-4bfd-887a-e4f982e0e61d" src="https://github.com/user-attachments/assets/1c5c3f6f-9926-4bfb-a4a7-4298ec28517c" />
+<img width="534" height="303" alt="471592657-03557315-3a10-4bfd-887a-e4f982e0e61d" src="https://github.com/user-attachments/assets/1c5c3f6f-9926-4bfb-a4a7-4298ec28517c" />
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=FF8C00&center=true&vCenter=true&width=450&lines=%E2%97%8F+system+online+%E2%80%94+welcome_" alt="system online, welcome" />
