@@ -14,6 +14,7 @@
 Olá! Sou **Shaianne Maciel**, estudante de Análise e Desenvolvimento de Sistemas. Estou aprendendo a criar aplicações com **Java**, **Spring Boot** e **MySQL**, além de **HTML**, **CSS** e **JavaScript**. Estou em busca de uma oportunidade de estágio na área.
 
 ---
+<div align="center">
 
 ![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=FF8C00)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0d1117?style=flat-square&logo=springboot&logoColor=FF8C00)
@@ -27,3 +28,4 @@ Olá! Sou **Shaianne Maciel**, estudante de Análise e Desenvolvimento de Sistem
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8c00,50:9a3412,100:0d1117&height=100&section=footer" width="100%" alt="rodapé" />
+
